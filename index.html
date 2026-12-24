@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>✨ TaskFlow</h1>
+    <p id="date"></p>
+
+    <div class="progress"><div id="bar"></div></div>
+    <p id="percent"></p>
+
+    <form id="form">
+      <input type="text" id="text" placeholder="What will you do today?" autocomplete="off">
+      <button type="submit">+ Add</button>
+    </form>
+
+    <div id="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="done">Done</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <footer>
+      <span id="count">0 left</span>
+      <button id="clear">Clear completed</button>
+    </footer>
+  </main>
+</body>
+</html>
